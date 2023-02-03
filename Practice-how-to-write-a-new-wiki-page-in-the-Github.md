@@ -39,7 +39,7 @@ Create links to the headings - separate spaces in the title with a dash (-).
 </div>
 <div align="right">
       <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
-         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:85%;">
       </a>
 </div>
 <div align="middle">
