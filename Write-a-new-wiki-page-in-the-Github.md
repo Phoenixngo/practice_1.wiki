@@ -47,3 +47,11 @@ Create links to the headings - separate spaces in the title with a dash (-).
          <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:50%;">
       </a>
 </div>
+
+## Concept
+### Summary
+In this section provide a brief summary of the conceptual information you plan to provide. This should allow the users to understand what they will find on this page.
+### Detailed Overview
+In this section provide the details to your conceptual information. This should allow the users to deep dive into understanding the concept. Use appropriate graphic or video files to explain the details.
+### Example
+In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept.
