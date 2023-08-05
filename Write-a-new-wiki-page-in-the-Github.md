@@ -1,14 +1,14 @@
 1. [My topic title](#Basics-Syntax-with-Wiki)
-2.1 [My topic subtitle 1](#Learn-how-to-insert-table-in-Github)-
-2.2 [My topic subtitle 2](#Learn-how-to-insert-image-in-Github)
-2.3 [My topic subtitle 3](#Learn-how-to-insert-mail-link-in-Github)
+2.1 [#Learn-how-to-insert-table-in-Github]
+2.2 [#Learn-how-to-insert-image-in-Github]
+2.3 [#Learn-how-to-insert-mail-link-in-Github]
 # Basics Syntax with Wiki
 👍 💯 
 -- 
 ## Learn how to insert table in Github
-| col1 | col2| col3 |
---- | --- | ---
-col text1| col text2 | col text1
+| Mon| TUe| Wed| Thur | Fri | Sat | Sun
+ --- | ---| ---| ---| ---| ---| ---
+Sticky Rice| Vietnamese bread | Banh Xeo |Fried Rice|Banh gio|Banh canh| Noodles
 
 ---
 | **Information type**|**Description**  |
@@ -17,13 +17,19 @@ col text1| col text2 | col text1
 |Task| Use it to provide instructional information, answering the question "How to do this?" | 
 |Concept| Use it to provide additional information, such as a table with reference values, or additional information | 
 
+|**Step** | **Instruction**|
+----| ----|
+|Step 1| Download and install the Microsoft 365 in Mac/Window
+|Step 2| Login and input the certified key of it
+|Step 3| Take a introduction journey of this app and use it
 
-## Learn how to insert image in Github
-![The Japanese Pogoda](https://github.com/Phoenixngo/practice_1/blob/main/Japanese%20pgd.jpg)
+## Learn how to insert images in Github
+![My Favorite quote] (https://github.com/Phoenixngo/practice_1/blob/main/Change%20Attitude.jpeg)
+"If you don't like something, change it. If you can't change it, change your attitude. Don't complain."
 
-## Learn how to insert mail link in Github
-[ngoc.phuong1193@gmail.com](mailto:ngoc.phuong1193@gmail.com)
+## Learn how to insert mail links in Github
 
+[https://kenh14.vn/] (The high rating site in Vietnam)
 ### Learn how to create a TOC in Wiki
 Syntax:
 Create links to the headings - separate spaces in the title with a dash (-).
