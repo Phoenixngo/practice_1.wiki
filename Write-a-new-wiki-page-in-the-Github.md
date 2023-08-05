@@ -29,7 +29,7 @@ Sticky Rice| Vietnamese bread | Banh Xeo |Fried Rice|Banh gio|Banh canh| Noodles
 
 ## Learn how to insert mail links in Github
 
-[https://kenh14.vn/] (The high rating site in Vietnam)
+[https://kenh14.vn/](The high rating site in Vietnam)
 ### Learn how to create a TOC in Wiki
 Syntax:
 Create links to the headings - separate spaces in the title with a dash (-).
